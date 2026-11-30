@@ -35,7 +35,7 @@
 				<key>bundle-identifier</key>
 				<string>com.biriz.homecheck.mobile</string>
 				<key>bundle-version</key>
-				<string>1.14</string>
+				<string>1.15</string>
 				<key>kind</key>
 				<string>software</string>
 				<key>platform-identifier</key>
